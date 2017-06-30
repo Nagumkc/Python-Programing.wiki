@@ -27,7 +27,7 @@ Output:
 ![](https://github.com/Nagumkc/Python-Programing/blob/master/Tutorial%203/Documentation/out_in.PNG)
 
 ***
-**2. Write a program  that takes a list of numbers  (for example, a = [5, 10, 15, 20, 25]) and  makes a new list of only the firstand  last elements of the given list. For  practice, write this code inside  a function. **
+**2. Write a program  that takes a list of numbers  (for example, a = [5, 10, 15, 20, 25]) and  makes a new list of only the firstand  last elements of the given list. For  practice, write this code inside  a function**
 
 Code:
 
