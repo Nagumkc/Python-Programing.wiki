@@ -61,6 +61,8 @@ Code:
 
 ![](https://github.com/Nagumkc/Python-Programing/blob/master/Tutorial%205/Documentation/lab-2.PNG)
 
+![](https://github.com/Nagumkc/Python-Programing/blob/master/Tutorial%205/Documentation/lab-2%20c.PNG)
+
 ![](https://github.com/Nagumkc/Python-Programing/blob/master/Tutorial%203/Documentation/lab_3_1.PNG)
 
 ![](https://github.com/Nagumkc/Python-Programing/blob/master/Tutorial%205/Documentation/lab-2b.PNG)
