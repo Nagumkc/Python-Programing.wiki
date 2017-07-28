@@ -36,7 +36,7 @@ Output:
 
 ![](https://github.com/Nagumkc/Python-Programing/blob/master/Tutorial%207/Documentation/1-out1.PNG)
 
-![](https://github.com/Nagumkc/Python-Programing/blob/master/Tutorial%207/Documentation/1-out2.PNG\)
+![](https://github.com/Nagumkc/Python-Programing/blob/master/Tutorial%207/Documentation/1-out2.PNG)
 
 
 ***
