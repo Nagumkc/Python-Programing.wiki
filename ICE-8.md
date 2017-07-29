@@ -20,4 +20,4 @@ Output:
 
 ![](https://github.com/Nagumkc/Python-Programing/blob/master/ICE%208/Documenation/1.PNG)
 
-![](https://github.com/Nagumkc/Python-Programing/blob/master/ICE%208/Documenation21.PNG)
+![](https://github.com/Nagumkc/Python-Programing/blob/master/ICE%208/Documenation/2.PNG)
